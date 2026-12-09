@@ -1,18 +1,19 @@
 {
-  "name": "torchaudio",
-  "version": "1.0.0",
-  "title": "مكتبة torchaudio للغة APL",
-  "description": "الصوت في PyTorch. كلمات عربية للغة APL تلف حزمة torchaudio.",
-  "entry": "torchaudio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchaudio"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchaudio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchaudio"
+ "name": "torchaudio",
+ "version": "1.0.0",
+ "title": "مكتبة torchaudio للغة APL",
+ "description": "الصوت في PyTorch. كلمات عربية للغة APL تلف حزمة torchaudio.",
+ "entry": "torchaudio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchaudio"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchaudio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchaudio",
+ "package": "torchaudio"
 }
